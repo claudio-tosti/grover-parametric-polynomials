@@ -1,0 +1,3 @@
+family,n verified,min y_m/threshold,attained at n
+even n (pi),5 .. 399922,17.31,6
+odd n (pi*sqrt2),5 .. 399923,19.14,5

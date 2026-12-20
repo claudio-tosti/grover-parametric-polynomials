@@ -1,0 +1,5 @@
+Formula,Evaluation,Wrong for,First failure n
+floor(pi/(4 asin 2^(-n/2)))  (exact k_opt),float64,1891 of 1998,110
+floor((pi/4) sqrt N),float64,1891 of 1998,110
+floor((pi/4) sqrt N),certified (interval),0 of 1998,-
+round((pi/4) sqrt N),certified (interval),1009 of 1998,7

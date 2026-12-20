@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Parametric polynomials for Grover's algorithm: arithmetic structure and numerical stability"
+version: 1.0.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/claudio-tosti/grover-parametric-polynomials"
+authors:
+  - family-names: Tosti
+    given-names: Claudio
+    affiliation: "IISS G. Marconi – M. Hack, Bari, Italy"
+    email: claudio.tosti@marconibari.edu.it
+keywords:
+  - Grover's algorithm
+  - amplitude amplification
+  - parametric polynomials
+  - numerical stability
+  - interval arithmetic

@@ -1,0 +1,7 @@
+n,K=k_opt,(2.5) and (7.1) identical integers,max error
+10,25,yes,8.03e-08
+12,50,yes,4.51e-07
+14,100,yes,1.82e-06
+16,201,yes,7.27e-06
+18,402,yes,3.07e-05
+20,804,yes,1.24e-04

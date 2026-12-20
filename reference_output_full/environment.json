@@ -1,0 +1,19 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "mpmath": "1.3.0",
+ "mpmath_backend": "python",
+ "python_flint": "0.9.0",
+ "matplotlib": "3.10.0",
+ "git_commit": null,
+ "script_sha256": "not available (run from a notebook cell)",
+ "argv": [
+  "/usr/local/lib/python3.13/dist-packages/colab_kernel_launcher.py",
+  "-f",
+  "/root/.local/share/jupyter/runtime/kernel-cc24ddff-48b3-4ece-b89a-4e6195f3c91d.json"
+ ],
+ "mode": "full",
+ "seed": 12345,
+ "date_utc": "2026-11-17T12:00:16Z"
+}
